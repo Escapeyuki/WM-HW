@@ -1,0 +1,19 @@
+short: 2.03M parameters, 150,000 training transitions, device mps
+{"step": 500, "minutes": 1.06, "train_l1": 0.05427, "model_psnr": 24.87, "copy_last_frame_psnr": 20.56}
+{"step": 1000, "minutes": 2.14, "train_l1": 0.03322, "model_psnr": 25.94, "copy_last_frame_psnr": 20.56}
+{"step": 1500, "minutes": 3.33, "train_l1": 0.02939, "model_psnr": 26.41, "copy_last_frame_psnr": 20.56}
+{"step": 2000, "minutes": 4.41, "train_l1": 0.02786, "model_psnr": 26.73, "copy_last_frame_psnr": 20.56}
+{"step": 2500, "minutes": 5.49, "train_l1": 0.02504, "model_psnr": 27.03, "copy_last_frame_psnr": 20.56}
+{"step": 3000, "minutes": 6.48, "train_l1": 0.02511, "model_psnr": 27.04, "copy_last_frame_psnr": 20.56}
+{"step": 3500, "minutes": 7.47, "train_l1": 0.02396, "model_psnr": 27.21, "copy_last_frame_psnr": 20.56}
+{"step": 4000, "minutes": 8.57, "train_l1": 0.02332, "model_psnr": 27.41, "copy_last_frame_psnr": 20.56}
+{"step": 4500, "minutes": 9.59, "train_l1": 0.02263, "model_psnr": 27.43, "copy_last_frame_psnr": 20.56}
+{"step": 5000, "minutes": 10.51, "train_l1": 0.02169, "model_psnr": 27.55, "copy_last_frame_psnr": 20.56}
+{"step": 5500, "minutes": 11.43, "train_l1": 0.02093, "model_psnr": 27.71, "copy_last_frame_psnr": 20.56}
+{"step": 6000, "minutes": 12.35, "train_l1": 0.02029, "model_psnr": 27.73, "copy_last_frame_psnr": 20.56}
+{"step": 6500, "minutes": 13.28, "train_l1": 0.01984, "model_psnr": 27.78, "copy_last_frame_psnr": 20.56}
+{"step": 7000, "minutes": 14.2, "train_l1": 0.01923, "model_psnr": 27.81, "copy_last_frame_psnr": 20.56}
+{"step": 7500, "minutes": 15.12, "train_l1": 0.01974, "model_psnr": 27.83, "copy_last_frame_psnr": 20.56}
+{"step": 8000, "minutes": 16.12, "train_l1": 0.01917, "model_psnr": 27.83, "copy_last_frame_psnr": 20.56}
+final {"model_psnr": 27.139841865390586, "copy_last_frame_psnr": 20.30930178477995}
+saved checkpoints/short.pt after 16.1 min

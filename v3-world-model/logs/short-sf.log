@@ -1,0 +1,2 @@
+short-sf: 2.03M parameters, 150,000 training transitions, device mps
+{"step": 500, "minutes": 28.23, "train_l1": 0.05766, "model_psnr": 27.48, "copy_last_frame_psnr": 20.56}

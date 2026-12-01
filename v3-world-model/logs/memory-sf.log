@@ -1,0 +1,7 @@
+memory-sf: 2.03M parameters, 150,000 training transitions, device mps
+{"step": 500, "minutes": 4.53, "train_l1": 0.04332, "model_psnr": 27.57, "copy_last_frame_psnr": 20.56}
+{"step": 1000, "minutes": 9.11, "train_l1": 0.04621, "model_psnr": 27.63, "copy_last_frame_psnr": 20.56}
+{"step": 1500, "minutes": 13.72, "train_l1": 0.04234, "model_psnr": 27.98, "copy_last_frame_psnr": 20.56}
+{"step": 2000, "minutes": 19.98, "train_l1": 0.03811, "model_psnr": 28.02, "copy_last_frame_psnr": 20.56}
+final {"model_psnr": 27.516679783169586, "copy_last_frame_psnr": 20.30930178477995, "after_8_own_frames_psnr": 20.808771390576645}
+saved checkpoints/memory-sf.pt after 24.7 min
