@@ -1,0 +1,7 @@
+long-sf: 2.04M parameters, 150,000 training transitions, device mps
+{"step": 500, "minutes": 2.44, "train_l1": 0.06467, "model_psnr": 27.37, "copy_last_frame_psnr": 20.56}
+{"step": 1000, "minutes": 4.8, "train_l1": 0.06079, "model_psnr": 27.55, "copy_last_frame_psnr": 20.56}
+{"step": 1500, "minutes": 7.56, "train_l1": 0.03847, "model_psnr": 27.67, "copy_last_frame_psnr": 20.56}
+{"step": 2000, "minutes": 10.35, "train_l1": 0.05643, "model_psnr": 27.68, "copy_last_frame_psnr": 20.56}
+final {"model_psnr": 26.987900478586138, "copy_last_frame_psnr": 20.30930178477995, "after_8_own_frames_psnr": 18.402250260464083}
+saved checkpoints/long-sf.pt after 10.4 min

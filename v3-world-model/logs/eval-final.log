@@ -1,0 +1,120 @@
+{
+  "short": {
+    "params": 2031683,
+    "train_minutes": 36.0,
+    "one_step_psnr": 27.0,
+    "after_8_own_frames_psnr": 18.32,
+    "turnaround": {
+      "back_at_start_vs_real": 19.07,
+      "half_turn_vs_real": 18.4,
+      "two_turns_vs_real": 19.15
+    },
+    "shown_room_first": {
+      "mean_over_48_turns_vs_real": 19.92,
+      "after_48_turns_vs_real": 18.37
+    },
+    "walk_return_vs_real": 22.74,
+    "wall": {
+      "change_per_blocked_step": 1.08,
+      "end_vs_real": 30.71
+    },
+    "doorway": {
+      "three_steps_in_vs_real": 27.3,
+      "next_room_vs_real": 21.07
+    },
+    "random_play_psnr": {
+      "step_1": 30.8,
+      "step_5": 24.16,
+      "step_10": 21.84,
+      "step_25": 19.76,
+      "step_50": 19.25,
+      "step_100": 19.81,
+      "step_200": 18.76
+    },
+    "ms_per_frame": 3.04
+  },
+  "long": {
+    "params": 2042051,
+    "train_minutes": 10.4,
+    "one_step_psnr": 26.99,
+    "after_8_own_frames_psnr": 18.4,
+    "turnaround": {
+      "back_at_start_vs_real": 19.07,
+      "half_turn_vs_real": 18.45,
+      "two_turns_vs_real": 19.11
+    },
+    "shown_room_first": {
+      "mean_over_48_turns_vs_real": 19.92,
+      "after_48_turns_vs_real": 18.4
+    },
+    "walk_return_vs_real": 22.91,
+    "wall": {
+      "change_per_blocked_step": 1.22,
+      "end_vs_real": 30.25
+    },
+    "doorway": {
+      "three_steps_in_vs_real": 27.24,
+      "next_room_vs_real": 20.73
+    },
+    "random_play_psnr": {
+      "step_1": 30.55,
+      "step_5": 24.02,
+      "step_10": 21.73,
+      "step_25": 19.64,
+      "step_50": 19.24,
+      "step_100": 19.85,
+      "step_200": 18.76
+    },
+    "ms_per_frame": 4.77
+  },
+  "memory": {
+    "params": 2032547,
+    "train_minutes": 24.7,
+    "one_step_psnr": 27.52,
+    "after_8_own_frames_psnr": 20.81,
+    "turnaround": {
+      "back_at_start_vs_real": 22.59,
+      "half_turn_vs_real": 18.18,
+      "two_turns_vs_real": 22.31
+    },
+    "shown_room_first": {
+      "mean_over_48_turns_vs_real": 29.66,
+      "after_48_turns_vs_real": 29.5
+    },
+    "walk_return_vs_real": 27.03,
+    "wall": {
+      "change_per_blocked_step": 1.56,
+      "end_vs_real": 28.55
+    },
+    "doorway": {
+      "three_steps_in_vs_real": 27.03,
+      "next_room_vs_real": 20.78
+    },
+    "random_play_psnr": {
+      "step_1": 30.3,
+      "step_5": 23.92,
+      "step_10": 22.04,
+      "step_25": 20.48,
+      "step_50": 19.5,
+      "step_100": 20.39,
+      "step_200": 18.39
+    },
+    "ms_per_frame": 5.86
+  },
+  "copy_last_frame": {
+    "one_step_psnr": 20.31
+  },
+  "walk_return_maps": 50,
+  "wall_maps": 50,
+  "doorway_maps": 50,
+  "frozen_first_frame": {
+    "step_1": 27.67,
+    "step_5": 21.04,
+    "step_10": 17.34,
+    "step_25": 16.53,
+    "step_50": 16.19,
+    "step_100": 16.15,
+    "step_200": 16.4
+  },
+  "real_game_ms_per_frame": 0.45
+}

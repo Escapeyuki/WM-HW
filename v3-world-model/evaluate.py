@@ -236,7 +236,7 @@ if __name__ == "__main__":
 		results[name]["wall"] = dict(
 			change_per_blocked_step=round(mean(acc[name]["change"]), 2),
 			end_vs_real=round(mean(acc[name]["end"]), 2))
-	results["wall_maps"] = len(acc["short"])
+	results["wall_maps"] = len(acc["short"]["end"])
 
 	# 4. Doorway: walk through a doorway into the next room.
 	acc = {name: dict(start=[], end=[]) for name, _ in MODELS}
@@ -256,7 +256,7 @@ if __name__ == "__main__":
 		results[name]["doorway"] = dict(
 			three_steps_in_vs_real=round(mean(acc[name]["start"]), 2),
 			next_room_vs_real=round(mean(acc[name]["end"]), 2))
-	results["doorway_maps"] = len(acc["short"])
+	results["doorway_maps"] = len(acc["short"]["end"])
 
 	# 5. Errors pile up: random play, 200 steps, PSNR against the real game at every step.
 	R, T = args.rollouts, 200
@@ -290,12 +290,8 @@ if __name__ == "__main__":
 	ax.plot(steps[1:], curves["frozen"].mean(0)[1:], color="#9c9c9c", lw=1.5, ls=(0, (4, 3)), label="First frame, never updated")
 	for name, label in MODELS:
 		ax.plot(steps[1:], curves[name].mean(0)[1:], color=COLORS[name], lw=2, label=label.replace("  ", ": "))
-	for name, label in MODELS + [("frozen", "First frame")]:
-		y = curves[name].mean(0)[-1]
-		ax.annotate(label.split("  ")[0] if name != "frozen" else "First frame", (T, y), xytext=(6, 0),
-			textcoords="offset points", va="center", fontsize=9, color="#0b0b0b")
 	ax.set_xscale("log")
-	ax.set_xlim(1, T * 1.25)
+	ax.set_xlim(1, T)
 	ax.set_xticks([1, 2, 5, 10, 20, 50, 100, 200])
 	ax.xaxis.set_major_formatter(matplotlib.ticker.ScalarFormatter())
 	ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
